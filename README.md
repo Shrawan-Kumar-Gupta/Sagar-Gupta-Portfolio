@@ -240,7 +240,7 @@ npm run lint
 
 ## 📌 Important Notes
 
-- Update `NEXT_PUBLIC_SITE_URL` before deploying.
+- Update `sagarkgupta.com.np` before deploying.
 - Replace placeholder photographs with your own images.
 - Update personal information and social media links.
 - Configure Resend before expecting the contact form to deliver emails.
@@ -251,7 +251,7 @@ npm run lint
 
 ## 👨‍💻 About Me
 
-**Sagar Kumar Gupta**
+**Shrawan Kumar Gupta**
 
 An aspiring software developer passionate about web development, modern technologies, creative UI design, and building meaningful digital experiences.
 
