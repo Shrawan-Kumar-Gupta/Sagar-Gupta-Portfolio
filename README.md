@@ -255,7 +255,7 @@ npm run lint
 
 An aspiring software developer passionate about web development, modern technologies, creative UI design, and building meaningful digital experiences.
 
-This portfolio represents my skills, education, projects, achievements, and journey as a developer.
+
 
 ---
 
